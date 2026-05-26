@@ -1,7 +1,6 @@
 package com.at.avro.mappers;
 
 import org.modeshape.common.text.Inflector;
-
 import java.util.function.Function;
 
 /**
@@ -13,9 +12,6 @@ public class ToCamelCase implements Function<String, String> {
 
     @Override
     public String apply(String name) {
-        while (name.startsWith("_")) {
-            name = name.substring(1);
-        }
-        return inflector.upperCamelCase(name, '_');
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

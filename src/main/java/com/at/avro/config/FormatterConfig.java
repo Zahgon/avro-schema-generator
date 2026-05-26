@@ -2,7 +2,6 @@ package com.at.avro.config;
 
 import java.util.HashMap;
 import java.util.Map;
-
 import com.at.avro.AvroField;
 import com.at.avro.AvroSchema;
 import com.at.avro.AvroType;
@@ -20,12 +19,18 @@ import com.at.avro.types.Enum;
 public class FormatterConfig {
 
     private String indent;
+
     private String lineSeparator;
+
     private String colon;
+
     private boolean prettyPrintFields;
+
     private boolean prettyPrintSchema;
 
-    private Map<Class, Formatter> formatters = new HashMap<Class, Formatter>() {{
+    private Map<Class, Formatter> formatters = new HashMap<Class, Formatter>() {
+
+        {
             put(AvroSchema.class, new SchemaFormatter());
             put(AvroField.class, new FieldFormatter());
             put(AvroType.class, new TypeFormatter());
@@ -34,66 +39,65 @@ public class FormatterConfig {
             put(Primitive.class, new PrimitiveFormatter());
             put(Decimal.class, new DecimalFormatter());
             put(Array.class, new ArrayFormatter());
-    }};
+        }
+    };
 
     private FormatterConfig() {
     }
 
     public String indent() {
-        return indent;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public String indent(int times) {
-        String result = "";
-        for (int i = 0; i < times; i++) {
-            result += indent();
-        }
-        return result;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public String colon() {
-        return colon;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public String lineSeparator() {
-        return lineSeparator;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean prettyPrintFields() {
-        return prettyPrintFields;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean prettyPrintSchema() {
-        return prettyPrintSchema;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public <T> Formatter<T> getFormatter(T dto) {
-        if (!formatters.containsKey(dto.getClass())) {
-            throw new IllegalArgumentException("Formatter not found for " + dto.getClass().getSimpleName());
-        }
-        return formatters.get(dto.getClass());
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public static Builder builder() {
-        return new Builder();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public static class Builder {
+
         private Map<Class, Formatter> formatters = new HashMap<>();
+
         private boolean prettyPrintSchema = true;
+
         private boolean prettyPrintFields = false;
+
         private boolean addSpaceAfterColon = true;
+
         private String indent = "  ";
 
         public <T> Builder setFormatter(Class<T> dtoClass, Formatter<T> formatter) {
-            formatters.put(dtoClass, formatter);
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
-        /** False - to print schema in one line, true - to print it nicely formatted. */
+        /**
+         * False - to print schema in one line, true - to print it nicely formatted.
+         */
         public Builder setPrettyPrintSchema(boolean prettyPrintSchema) {
-            this.prettyPrintSchema = prettyPrintSchema;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         /**
@@ -101,25 +105,18 @@ public class FormatterConfig {
          * if prettyPrintSchema is false, prettyPrintFields is ignored.
          */
         public Builder setPrettyPrintFields(boolean prettyPrintFields) {
-            this.prettyPrintFields = prettyPrintFields;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
-        /** Set indent value for pretty printing. */
+        /**
+         * Set indent value for pretty printing.
+         */
         public Builder setIndent(String indent) {
-            this.indent = indent;
-            return this;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
 
         public FormatterConfig build() {
-            FormatterConfig config = new FormatterConfig();
-            config.formatters.putAll(this.formatters);
-            config.lineSeparator = prettyPrintSchema ? "\n" : "";
-            config.colon = addSpaceAfterColon ? ": " : ":";
-            config.prettyPrintFields = prettyPrintFields && prettyPrintSchema;
-            config.prettyPrintSchema = prettyPrintSchema;
-            config.indent = prettyPrintSchema ? indent : "";
-            return config;
+            throw new UnsupportedOperationException("STUB: not implemented");
         }
     }
 }

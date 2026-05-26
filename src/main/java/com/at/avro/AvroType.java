@@ -1,7 +1,6 @@
 package com.at.avro;
 
 import java.util.StringJoiner;
-
 import com.at.avro.types.Type;
 
 /**
@@ -12,6 +11,7 @@ import com.at.avro.types.Type;
 public class AvroType {
 
     private final Type type;
+
     private final boolean nullable;
 
     public AvroType(Type type, boolean nullable) {
@@ -20,18 +20,15 @@ public class AvroType {
     }
 
     public Type getType() {
-        return type;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean isNullable() {
-        return nullable;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public String toString() {
-        return new StringJoiner(", ", AvroType.class.getSimpleName() + "[", "]")
-                .add("type=" + type)
-                .add("nullable=" + nullable)
-                .toString();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

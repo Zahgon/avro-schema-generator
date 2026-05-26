@@ -12,11 +12,11 @@ public abstract class Type {
     }
 
     public String getPrimitiveType() {
-        return primitiveType;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public String toString() {
-        return getClass().getSimpleName() + "(" + primitiveType + ")";
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

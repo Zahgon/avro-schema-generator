@@ -1,7 +1,6 @@
 package com.at.avro.types;
 
 import com.at.avro.config.AvroConfig;
-
 import schemacrawler.schema.Column;
 
 /**
@@ -10,6 +9,7 @@ import schemacrawler.schema.Column;
 public class Date extends Type {
 
     private final String logicalType = "timestamp-millis";
+
     private final String javaClass;
 
     public Date(Column column, AvroConfig config) {
@@ -18,15 +18,15 @@ public class Date extends Type {
     }
 
     public String getLogicalType() {
-        return logicalType;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public String getJavaClass() {
-        return javaClass;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public String toString() {
-        return super.toString() + ": " + getLogicalType();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

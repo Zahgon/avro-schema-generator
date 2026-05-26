@@ -1,7 +1,6 @@
 package com.at.avro.mappers;
 
 import org.modeshape.common.text.Inflector;
-
 import java.util.function.Function;
 
 /**
@@ -13,6 +12,6 @@ public class RemovePlural implements Function<String, String> {
 
     @Override
     public String apply(String name) {
-        return inflector.singularize(name);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

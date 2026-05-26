@@ -10,15 +10,17 @@ import com.at.avro.formatters.Formatter;
  */
 public class SchemaGenerator {
 
-    /** Generates an avro schema based on default formatting configuration. */
+    /**
+     * Generates an avro schema based on default formatting configuration.
+     */
     public static String generate(AvroSchema schema) {
-        FormatterConfig defaultConfig = FormatterConfig.builder().build();
-        return generate(schema, defaultConfig);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
-    /** Generates an avro schema based on a given FormatterConfig */
+    /**
+     * Generates an avro schema based on a given FormatterConfig
+     */
     public static String generate(AvroSchema schema, FormatterConfig config) {
-        Formatter<AvroSchema> formatter = config.getFormatter(schema);
-        return formatter.toJson(schema, config);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

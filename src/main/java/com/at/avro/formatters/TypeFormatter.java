@@ -13,13 +13,6 @@ public class TypeFormatter implements Formatter<AvroType> {
 
     @Override
     public String toJson(AvroType avroType, FormatterConfig formatterConfig) {
-        Formatter<Type> formatter = formatterConfig.getFormatter(avroType.getType());
-        String json = formatter.toJson(avroType.getType(), formatterConfig);
-
-        if (avroType.isNullable()) {
-            return "[ \"null\", " + json + " ]";
-        }
-
-        return json;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

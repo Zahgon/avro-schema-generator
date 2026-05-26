@@ -1,7 +1,6 @@
 package com.at.avro.types;
 
 import com.at.avro.config.AvroConfig;
-
 import schemacrawler.schema.Column;
 
 /**
@@ -10,8 +9,11 @@ import schemacrawler.schema.Column;
 public class Decimal extends Type {
 
     private final int precision;
+
     private final int scale;
+
     private final String javaClass;
+
     private final String logicalType = "decimal";
 
     public Decimal(Column column, AvroConfig config) {
@@ -22,23 +24,23 @@ public class Decimal extends Type {
     }
 
     public String getJavaClass() {
-        return javaClass;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public String getLogicalType() {
-        return logicalType;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public int getPrecision() {
-        return precision;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public int getScale() {
-        return scale;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public String toString() {
-        return super.toString() + ": " + logicalType + "[" + getPrecision() + ":" + getScale() + "]";
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }
